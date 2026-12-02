@@ -2,8 +2,8 @@
 
 Official repository for the paper: **"GBT-SAM: A Parameter-Efficient Depth-Aware Model for Generalizable Brain Tumor Segmentation on mp-MRI"**.
 
-[![arXiv](https://img.shields.io/badge/arXiv-2503.04325-b31b1b.svg)](https://arxiv.org/abs/2503.04325)
-
+[![Paper](https://img.shields.io/badge/📄_Click_to_read_the_paper!-B31B1B?style=for-the-badge)](https://doi.org/10.1002/ima.70389)
+[![arXiv](https://img.shields.io/badge/arXiv-2503.04325-B31B1B?style=for-the-badge)](https://arxiv.org/abs/2503.04325)
 ---
 
 ## Overview
@@ -63,9 +63,12 @@ All requirements, environment configurations, dataset preparation guidelines, an
 If you find this repository or our architectural approach useful for your research, please cite our work:
 
 ```bibtex
-@article{diana2025gbtsam,
+@article{diana2026gbt,
   title={GBT-SAM: A Parameter-Efficient Depth-Aware Model for Generalizable Brain Tumor Segmentation on mp-MRI},
   author={Diana-Albelda, Cecilia and Alcover-Couso, Roberto and Garc{\'\i}a-Mart{\'\i}n, {\'A}lvaro and Bescos, Jesus and Escudero-Vi{\~n}olo, Marcos},
-  journal={arXiv preprint arXiv:2503.04325}, 
-  year={2025}
-}
+  journal={International Journal of Imaging Systems and Technology},
+  volume={36},
+  number={4},
+  pages={e70389},
+  year={2026},
+  publisher={Wiley Online Library}}
